@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="kunal sharma — builds things that actually ship" width="100%" />
+<img src="header" alt="kunal sharma — builds things that actually ship" width="100%" />
 
 <br/>
 
