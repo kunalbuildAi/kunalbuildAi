@@ -1,4 +1,4 @@
-<img src="header" alt="kunal sharma — builds things that actually ship" width="100%" />
+<img src="https://raw.githubusercontent.com/kunalbuildAi/kunalbuildAi/main/assets/header.svg" alt="kunal sharma — builds things that actually ship" width="100%" />
 
 <br/>
 
